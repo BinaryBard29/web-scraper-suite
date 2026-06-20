@@ -95,8 +95,4 @@ web-scraper-suite/
 - Scheduler
 - Email Notifications
 
----
 
-## License
-
-MIT
